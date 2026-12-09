@@ -1,7 +1,7 @@
 (defsystem "rag-backend-hybrid"
   :version "0.1.1"
   :description "In-process Okapi BM25 + RRF/linear hybrid store for rag-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("rag-protocol")
   :serial t
